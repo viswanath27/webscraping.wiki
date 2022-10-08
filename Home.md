@@ -4,9 +4,9 @@ Below are the details of the Conferences which we
 
 | S.No| Conference Name | Last date | Link | Topic|Location|Comments|
 | --- | --------------- | ----------| -----| -----|--------|--------|
-|1|**FinancialNews&Data**-IEEE-BigData 2022The 6th IEEE International Workshop on Big Data for Financial News and Data |Oct 10, 2022|[FinancialNews&Data](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)|Question answering system in financial domain|||
-|2|**JARES** 2022International Journal of Advance Robotics & Expert Systems |Oct 15, 2022|[JARES](https://airccse.com/jares/index.html)|Human-Machine Interaction|||
-|3|**NLDML** 20232nd International Conference on NLP, Data Mining and Machine Learning |Oct 15, 2022|[NLDML](https://nldml2023.org/ )|Question Answering (QA)|||
+|1|**FinancialNews&Data**-IEEE-BigData 2022 |Oct 10, 2022|[FinancialNews&Data](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)|Question answering system in financial domain|||
+|2|**JARES** 2022 |Oct 15, 2022|[JARES](https://airccse.com/jares/index.html)|Human-Machine Interaction|||
+|3|**NLDML**  |Oct 15, 2022|[NLDML](https://nldml2023.org/ )|Question Answering (QA)|||
 |4|**AUEN** 20232nd International Conference on Automation and Engineering |Oct 15, 2022|[AUEN](https://auen2023.org/)|NLP in Robotic Process Automation|||
 |5|**IEEE Big Data** - MMBD 2022IEEE Big Data 2022 Workshop on Multimodal Big Data (Virtually) |Oct 17, 2022|[IEEE Big Data](https://www.comstar-tech.org/workshops/workshop_2022_MMBD.html)|Language and vision|||
 |6|**EEI** 20238th International Conference on Emerging Trends in Electrical, Electronics & Instrumentation Engineering |Oct 17, 2022|[EEI](https://eei2023.org/ )||||
