@@ -26,6 +26,6 @@ Below are the details of the Conferences which we
 |20|**DaKM** 20238th International Conference on Data Mining & Knowledge Management |Oct 29, 2022|[DaKM](https://ccsit2023.org/dakm/index)|Data and Knowledge Representation||
 |21|**NLPCL** 20234th International Conference on Natural Language Processing and Computational Linguistics |Oct 29, 2022|[NLPCL](https://ccsit2023.org/nlpcl/index)|Question Answering||
 |22|**ACM**-Ei/Scopus-MLBDM 20222022 2nd International Conference on Machine Learning and Big Data Management√Ø¬º¬àMLBDM 2022√Ø¬º¬â-EI Compendex |Oct 30, 2022|[ACM](http://www.mlbdm.net/)|Deep learning||
-|||||||
-|||||||
-|||||||
+|23|**SCSN** The 11th IEEE International Workshop on Semantic Computing for Social Networks and Organization Sciences|Nov 7, 2022 (Nov 1, 2022)||||
+|24|**ACM PRIS** 2023 5th International Conference on Pattern Recognition and Intelligent Systems (PRIS 2023)|Jan 30, 2023||||
+|25|**PRA 2023** 5th Workshop on Pattern Recognition Applications (PRA 2023)|Jan 30, 2023||||
