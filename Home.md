@@ -4,7 +4,7 @@ Below are the details of the Conferences which we
 
 | S.No| Conference Name | Last date | Link | Topic|
 | --- | --------------- | ----------| -----| -----|
-|1 FinancialNews&Data-IEEE-BigData 2022The 6th IEEE International Workshop on Big Data for Financial News and Data ||||
+|1|FinancialNews&Data-IEEE-BigData 2022The 6th IEEE International Workshop on Big Data for Financial News and Data ||||
 |2|JARES 2022International Journal of Advance Robotics & Expert Systems ||||
 |3|NLDML 20232nd International Conference on NLP, Data Mining and Machine Learning ||||
 |4|AUEN 20232nd International Conference on Automation and Engineering ||||
