@@ -12,7 +12,7 @@ Below are the details of the Conferences which we
 |6|**EEI** 20238th International Conference on Emerging Trends in Electrical, Electronics & Instrumentation Engineering |Oct 17, 2022|||
 |7|**IOTBC** 2023International Conference IOT, Blockchain and Cryptography |Oct 17, 2022|||
 |8|**NLPAI** 2023International Conference on NLP & AI |Oct 17, 2022|||
-|9|**CBW** 20234th International Conference on Cloud, Big Data and Web Services |Oct 17, 2022|||
+|9|**CBW** 20234th International Conference on Cloud, Big Data and Web Services |Oct 20, 2022|||
 |10|**CBDA** 20234th International Conference on Big Data |Oct 20, 2022|||
 |11|**NLPML** 20234th International Conference on Natural Language Processing and Machine Learning |Oct 20, 2022|||
 |12|**NLCAI** 20234th International Conference on Natural Language Computing and AI |Oct 20, 2022|||
