@@ -4,8 +4,6 @@ Below are the details of the Conferences which we
 
 | S.No| Conference Name | Last date | Link | Topic|
 | --- | --------------- | ----------| -----| -----|
-| S.No| Conference Name | Last date | Link | Topic|
-| --- | --------------- | ----------| -----| -----|
 |1|**FinancialNews&Data**-IEEE-BigData 2022The 6th IEEE International Workshop on Big Data for Financial News and Data |Oct 10, 2022|[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)||
 |2|**JARES** 2022International Journal of Advance Robotics & Expert Systems |Oct 15, 2022|[conf link](https://airccse.com/jares/index.html)||
 |3|**NLDML** 20232nd International Conference on NLP, Data Mining and Machine Learning |Oct 15, 2022|[conf link](https://nldml2023.org/ )||
