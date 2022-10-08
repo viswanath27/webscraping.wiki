@@ -11,7 +11,7 @@ Below are the details of the Conferences which we
 |5|**IEEE Big Data** - MMBD 2022IEEE Big Data 2022 Workshop on Multimodal Big Data (Virtually) |Oct 17, 2022|[IEEE Big Data](https://www.comstar-tech.org/workshops/workshop_2022_MMBD.html)|Language and vision|
 |6|**EEI** 20238th International Conference on Emerging Trends in Electrical, Electronics & Instrumentation Engineering |Oct 17, 2022|[EEI](https://eei2023.org/ )||
 |7|**IOTBC** 2023International Conference IOT, Blockchain and Cryptography |Oct 17, 2022|[IOTBC](https://iotbc2023.org/ )||
-|8|**NLPAI** 2023International Conference on NLP & AI |Oct 17, 2022|[NLPAI](https://nlpai2023.org/)||
+|8|**NLPAI** 2023International Conference on NLP & AI |Oct 17, 2022|[NLPAI](https://nlpai2023.org/)||Deep Learning, Neural Languages and NLP
 |9|**CBW** 20234th International Conference on Cloud, Big Data and Web Services |Oct 20, 2022|[CBW](https://www.icaita2023.org/cbw/index )||
 |10|**CBDA** 20234th International Conference on Big Data |Oct 20, 2022|[CBDA](https://cosit2023.org/cbda/index )||
 |11|**NLPML** 20234th International Conference on Natural Language Processing and Machine Learning |Oct 20, 2022|[NLPML](https://cosit2023.org/nlpml/index )||
