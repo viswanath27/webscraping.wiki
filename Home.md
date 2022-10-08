@@ -25,4 +25,4 @@ Below are the details of the Conferences which we
 |19|**NC** 202311th International Conference of Networks and Communications |Oct 29, 2022|[NC](https://itcse2023.org/nc/index)|||
 |20|**DaKM** 20238th International Conference on Data Mining & Knowledge Management |Oct 29, 2022|[DaKM](https://ccsit2023.org/dakm/index)|Data and Knowledge Representation||
 |21|**NLPCL** 20234th International Conference on Natural Language Processing and Computational Linguistics |Oct 29, 2022|[NLPCL](https://ccsit2023.org/nlpcl/index)|Question Answering||
-|22|**ACM**-Ei/Scopus-MLBDM 20222022 2nd International Conference on Machine Learning and Big Data Management√Ø¬º¬àMLBDM 2022√Ø¬º¬â-EI Compendex |Oct 30, 2022|[ACM](http://www.mlbdm.net/)|||
+|22|**ACM**-Ei/Scopus-MLBDM 20222022 2nd International Conference on Machine Learning and Big Data Management√Ø¬º¬àMLBDM 2022√Ø¬º¬â-EI Compendex |Oct 30, 2022|[ACM](http://www.mlbdm.net/)|Deep learning||
