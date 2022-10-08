@@ -8,7 +8,7 @@ Below are the details of the Conferences which we
 |2|**JARES** 2022International Journal of Advance Robotics & Expert Systems |Oct 15, 2022|[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)||
 |3|**NLDML** 20232nd International Conference on NLP, Data Mining and Machine Learning |Oct 15, 2022|[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)||
 |4|**AUEN** 20232nd International Conference on Automation and Engineering |Oct 15, 2022|[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)||
-|5|**IEEE Big Data** - MMBD 2022IEEE Big Data 2022 Workshop on Multimodal Big Data (Virtually) |Oct 17, 2022||[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)|
+|5|**IEEE Big Data** - MMBD 2022IEEE Big Data 2022 Workshop on Multimodal Big Data (Virtually) |Oct 17, 2022|[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)||
 |6|**EEI** 20238th International Conference on Emerging Trends in Electrical, Electronics & Instrumentation Engineering |Oct 17, 2022|[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)||
 |7|**IOTBC** 2023International Conference IOT, Blockchain and Cryptography |Oct 17, 2022|[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)||
 |8|**NLPAI** 2023International Conference on NLP & AI |Oct 17, 2022|[conf link](https://intelligentfinance.github.io/IEEE2022-BigData-Workshop/index.html)||
