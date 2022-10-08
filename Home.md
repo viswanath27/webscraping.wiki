@@ -21,7 +21,7 @@ Below are the details of the Conferences which we
 |15|**DKMP**  202311th International Conference on Data Mining & Knowledge Management Process |Oct 20, 2022|[DKMP](https://www.ccsea2023.org/dkmp/index)|Knowledge Processing||
 |16|**NCO** 20239th International Conference on Networks and Communications |Oct 20, 2022|[NCO](https://www.icaita2023.org/nco/index)|||
 |17|**ACSIT** 202311th International Conference of Advanced Computer Science & Information Technology |Oct 20, 2022|[ACSIT](https://acsit2023.org/)|Natural Language Processing||
-|18|**CCSIT**  202313th International Conference on Computer Science and Information Technology |Oct 29, 2022|[CCSIT](https://ccsit2023.org/)|||
+|18|**CCSIT**  202313th International Conference on Computer Science and Information Technology |Oct 29, 2022|[CCSIT](https://ccsit2023.org/)|NLP||
 |19|**NC** 202311th International Conference of Networks and Communications |Oct 29, 2022|[NC](https://itcse2023.org/nc/index)|||
 |20|**DaKM** 20238th International Conference on Data Mining & Knowledge Management |Oct 29, 2022|[DaKM](https://ccsit2023.org/dakm/index)|||
 |21|**NLPCL** 20234th International Conference on Natural Language Processing and Computational Linguistics |Oct 29, 2022|[NLPCL](https://ccsit2023.org/nlpcl/index)|||
