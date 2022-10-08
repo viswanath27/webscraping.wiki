@@ -14,7 +14,7 @@ Below are the details of the Conferences which we
 |8|**NLPAI** 2023International Conference on NLP & AI |Oct 17, 2022|[NLPAI](https://nlpai2023.org/)|Deep Learning, Neural Languages and NLP|
 |9|**CBW** 20234th International Conference on Cloud, Big Data and Web Services |Oct 20, 2022|[CBW](https://www.icaita2023.org/cbw/index )||
 |10|**CBDA** 20234th International Conference on Big Data |Oct 20, 2022|[CBDA](https://cosit2023.org/cbda/index )||
-|11|**NLPML** 20234th International Conference on Natural Language Processing and Machine Learning |Oct 20, 2022|[NLPML](https://cosit2023.org/nlpml/index )||
+|11|**NLPML** 20234th International Conference on Natural Language Processing and Machine Learning |Oct 20, 2022|[NLPML](https://cosit2023.org/nlpml/index )|Question Answering|
 |12|**NLCAI** 20234th International Conference on Natural Language Computing and AI |Oct 20, 2022|[NLCAI](http://ccsea2023.org/nlcai/index )||
 |13|**CoNeCo** 202315th International Conference on Computer Networks & Communications |Oct 20, 2022|[CoNeCo](https://acsit2023.org/coneco/index )||
 |14|**CCSEA**  202313th International Conference on Computer Science, Engineering and Applications |Oct 20, 2022|[CCSEA](https://www.ccsea2023.org/ )||
