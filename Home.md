@@ -17,7 +17,7 @@ Below are the details of the Conferences which we
 |11|**NLPML** 20234th International Conference on Natural Language Processing and Machine Learning |Oct 20, 2022|[NLPML](https://cosit2023.org/nlpml/index )|Question Answering||
 |12|**NLCAI** 20234th International Conference on Natural Language Computing and AI |Oct 20, 2022|[NLCAI](http://ccsea2023.org/nlcai/index )|Question Answering||
 |13|**CoNeCo** 202315th International Conference on Computer Networks & Communications |Oct 20, 2022|[CoNeCo](https://acsit2023.org/coneco/index )|||
-|14|**CCSEA**  202313th International Conference on Computer Science, Engineering and Applications |Oct 20, 2022|[CCSEA](https://www.ccsea2023.org/ )|||
+|14|**CCSEA**  202313th International Conference on Computer Science, Engineering and Applications |Oct 20, 2022|[CCSEA](https://www.ccsea2023.org/ )|Natural Language Processing||
 |15|**DKMP**  202311th International Conference on Data Mining & Knowledge Management Process |Oct 20, 2022|[DKMP](https://www.ccsea2023.org/dkmp/index)|||
 |16|**NCO** 20239th International Conference on Networks and Communications |Oct 20, 2022|[NCO](https://www.icaita2023.org/nco/index)|||
 |17|**ACSIT** 202311th International Conference of Advanced Computer Science & Information Technology |Oct 20, 2022|[ACSIT](https://acsit2023.org/)|||
