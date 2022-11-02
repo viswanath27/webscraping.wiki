@@ -1,7 +1,7 @@
 # Rasa Architecture 
 
 
-
+![slide 1](https://github.com/viswanath27/webscraping/blob/Version2/rasa_architecture/slide_pictures/slide_1.png)
 
 # Conference Details
 
